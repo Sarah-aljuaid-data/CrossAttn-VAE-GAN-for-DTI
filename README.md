@@ -10,8 +10,7 @@ The proposed framework integrates:
 * ESM-2 and GraphBERT for protein representation learning.
 * Cross-Attention mechanism for multimodal feature fusion.
 * Variational Autoencoder (VAE) for latent representation learning.
-* Generative Adversarial Network (GAN) for improving latent feature quality.
-* Cosine-based classifier for binary DTI prediction.
+* Generative Adversarial Network (GAN) for adversarial regularisation of fused drug–protein representations.* Cosine-based classifier for binary DTI prediction.
 
 ### Datasets
 
@@ -26,7 +25,7 @@ Experiments were conducted on:
 * biosnap_py.py : BIOSNAP experiment.
 * davis_py.py : DAVIS experiment.
 * bindingdb_py.py : BindingDB experiment.
-
+* crossattn_lib.py: Shared utilities for the additional DAVIS experiments, including component ablations, fusion comparisons, and threshold evaluation.
 ### Requirements
 
 Python 3.10+
@@ -40,9 +39,7 @@ Main libraries:
 * Pandas
 
 ### Results
-
-The proposed model achieved strong performance across multiple benchmarks and demonstrated improved generalization under unseen drug and unseen protein settings.
-
+*The framework was evaluated on BIOSNAP, DAVIS, and BindingDB. Cold-start evaluations covered unseen drugs and unseen proteins on BIOSNAP, with additional DAVIS experiments that also held out both drugs and proteins.
 ### Author
 
 Sara Aljuaid and Ohood Althobaiti (IEEE member)
