@@ -26,7 +26,7 @@ Experiments were conducted on:
 * biosnap_py.py : BIOSNAP experiment.
 * davis_py.py : DAVIS experiment.
 * bindingdb_py.py : BindingDB experiment.
-* crossattn_lib.py: Shared utilities for the additional DAVIS experiments, including component ablations, fusion comparisons, and threshold evaluation.
+*Additional Experiments/: Contains the additional DAVIS experiments, component ablations, fusion comparisons, threshold evaluation, BindingDB interpretability analysis, shared utilities, and experimental results.
 ### Requirements
 
 Python 3.10+
