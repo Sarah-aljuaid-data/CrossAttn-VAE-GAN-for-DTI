@@ -11,7 +11,7 @@ The proposed framework integrates:
 * Cross-Attention mechanism for multimodal feature fusion.
 * Variational Autoencoder (VAE) for latent representation learning.
 * Generative Adversarial Network (GAN) for adversarial regularisation of fused drug–protein representations.
-*Cosine-based classifier for binary DTI prediction.
+* Cosine-based classifier for binary DTI prediction.
 
 ### Datasets
 
@@ -26,7 +26,7 @@ Experiments were conducted on:
 * biosnap_py.py : BIOSNAP experiment.
 * davis_py.py : DAVIS experiment.
 * bindingdb_py.py : BindingDB experiment.
-*Additional Experiments and Analyses: Contains the additional DAVIS experiments, component ablations, fusion comparisons, threshold evaluation, BindingDB interpretability analysis, shared utilities, and experimental results.
+* Additional Experiments and Analyses: Contains the additional DAVIS experiments, component ablations, fusion comparisons, threshold evaluation, BindingDB interpretability analysis, shared utilities, and experimental results.
 ### Requirements
 
 Python 3.10+
