@@ -10,7 +10,8 @@ The proposed framework integrates:
 * ESM-2 and GraphBERT for protein representation learning.
 * Cross-Attention mechanism for multimodal feature fusion.
 * Variational Autoencoder (VAE) for latent representation learning.
-* Generative Adversarial Network (GAN) for adversarial regularisation of fused drug–protein representations.* Cosine-based classifier for binary DTI prediction.
+* Generative Adversarial Network (GAN) for adversarial regularisation of fused drug–protein representations.
+* * Cosine-based classifier for binary DTI prediction.
 
 ### Datasets
 
